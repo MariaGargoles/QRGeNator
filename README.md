@@ -37,8 +37,13 @@ Diseñado siguiendo **patrones responsive** y **buenas prácticas de UX/UI**, pa
 ---
 
 <div align="center">
+
+<img width="1607" height="1075" alt="imagen" src="https://github.com/user-attachments/assets/41781c94-54c0-4040-91be-b7631cc08b8d" />
+<br>
+<br>
+
   
-![Ejemplo de QR]<img width="504" height="504" alt="qr" src="https://github.com/user-attachments/assets/27e19268-100b-4514-8e96-0f299220b89e" />
+<img width="504" height="504" alt="qr" src="https://github.com/user-attachments/assets/27e19268-100b-4514-8e96-0f299220b89e" />
 
 
 </div>
@@ -67,4 +72,5 @@ composer install
 # Iniciar servidor local
 php -S localhost:8000
 ```
+
 
