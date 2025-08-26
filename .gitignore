@@ -1,0 +1,23 @@
+# Composer
+/vendor/
+/composer.phar
+/composer.lock
+
+# Node.js
+/node_modules/
+/package-lock.json
+/npm-debug.log
+/.yarn
+/yarn-error.log
+/.pnp.*
+.pnp.js
+
+# Temp & cache
+/tmp/*
+!/tmp/.gitkeep
+
+# Screenshots / assets de prueba
+/screenshoots/
+
+# Archivos locales de debug
+info.php
